@@ -6,6 +6,6 @@ use Illuminate\Database\Eloquent\Model;
 
 class Item extends Model
 {
-    // TODO: allow mass assignment for name, price, stock
-    protected $fillable = [];
+    // Fields that can be filled using create() and update()
+    protected $fillable = ['name', 'price', 'stock'];
 }
